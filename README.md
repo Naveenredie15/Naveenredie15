@@ -134,8 +134,6 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenredie15&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=Naveenredie15&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Naveenredie15&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph"/>
 </div>
 
 ---
