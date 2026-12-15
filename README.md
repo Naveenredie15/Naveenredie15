@@ -69,7 +69,6 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
 | Repo | What it does | Stack |
 |---|---|---|
 | [**data-privacy-guard**](https://github.com/Naveenredie15/data-privacy-guard) | Chrome extension that catches personal data and secrets before you paste them into AI chatbots | TypeScript |
-| [**OpenInbox**](https://github.com/Naveenredie15/OpenInbox) | Free, unlimited business email on your own domains, running entirely on your free Cloudflare account | TypeScript · Cloudflare |
 | [**expense-tracker**](https://github.com/Naveenredie15/expense-tracker) | Privacy-first Android expense tracker that parses bank SMS fully on-device — no internet, no cloud | Kotlin · Jetpack Compose |
 
 ---
