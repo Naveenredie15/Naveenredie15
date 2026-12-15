@@ -70,6 +70,7 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
 |---|---|---|
 | [**data-privacy-guard**](https://github.com/Naveenredie15/data-privacy-guard) | Chrome extension that catches personal data and secrets before you paste them into AI chatbots | TypeScript |
 | [**expense-tracker**](https://github.com/Naveenredie15/expense-tracker) | Privacy-first Android expense tracker that parses bank SMS fully on-device — no internet, no cloud | Kotlin · Jetpack Compose |
+| [**vinayaka_game**](https://github.com/Naveenredie15/vinayaka_game) | Ganesh-festival web game — 3D tractor runner + 4-act 2D story mode. [Play it](https://vinayaka-game-six.vercel.app) | Three.js · JavaScript |
 
 ---
 
