@@ -23,12 +23,10 @@
 
 I build **production-grade AI systems** — RAG pipelines, agentic workflows, and the data infrastructure underneath them.
 
-- 🧠 **Now:** AI Data Engineer at **[Factly](https://factly.in)** — agentic RAG over government data, served as chatbots on web and WhatsApp
+- 🧠 **Now:** AI Data Engineer at **[Factly](https://factly.in)**
 - 🚀 **Building:** two live products, solo, end to end — **[SadhanAI](https://sadhanai.com)** and **[ENROOP](https://enroop.com)**
-- 🛠️ **Platform:** wrote an internal library that lets anyone schedule Kubernetes / Argo workflows from one YAML file
-- 🤖 **AI tooling:** Claude Code agents that review code, triage workflow logs, and raise their own fix PRs
 - 🎓 **Education:** B.Tech ECE + Minors in Data Science, Vardhaman College of Engineering (2020–2024)
-- 📍 Hyderabad, India · open to **Applied AI / AI Data Engineer** roles
+- 📍 Hyderabad, India
 
 ---
 
@@ -36,8 +34,8 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
 
 | Role | Company | Period | Highlights |
 |---|---|---|---|
-| **AI Data Engineer** | Factly | Apr 2025 – now | Agentic RAG chatbots (LangGraph + Qdrant on GKE), WhatsApp scam-detection bot, Claude Code agents |
-| **Data Engineer** | Factly | Jan 2024 – Mar 2025 | ETL for government PDFs (2000–2026), weekly + monthly pipelines, Argo self-serve scheduler |
+| **AI Data Engineer** | Factly | Apr 2025 – now | RAG pipelines and agentic AI applications |
+| **Data Engineer** | Factly | Jan 2024 – Mar 2025 | Data pipelines and ETL at scale |
 
 ---
 
@@ -62,23 +60,6 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
       <img src="https://img.shields.io/badge/Postgres-336791?style=flat-square"/>
       <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square"/>
       <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏛️ Public-sector persona RAG</h3>
-      <p>Scrape government PDFs → clean with LLMs → embed into Qdrant → serve a stateful LangGraph chatbot. Refreshes every 24h on Argo.</p>
-      <img src="https://img.shields.io/badge/PRODUCTION-0EA5E9?style=flat-square"/>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
-      <img src="https://img.shields.io/badge/GKE-4285F4?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ WhatsApp scam-detection bot</h3>
-      <p>Real-time conversational AI over scam-data PDFs, delivered on WhatsApp. Semantic search with Qdrant, routing with LangGraph.</p>
-      <img src="https://img.shields.io/badge/LIVE-22C55E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square"/>
     </td>
   </tr>
 </table>
@@ -124,17 +105,6 @@ I build **production-grade AI systems** — RAG pipelines, agentic workflows, an
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-
----
-
-### 📊 GitHub stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Naveenredie15&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naveenredie15&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=Naveenredie15&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</div>
 
 ---
 
